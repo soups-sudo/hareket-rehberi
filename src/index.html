@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2F626D">
+<title>Hareket Rehberi</title>
+<meta name="claude:search" content="Her gün nasıl hissettiğini ve ağrın olup olmadığını sorup spor rutinini ona göre yazan egzersiz uygulaması. Hedefe, seviyeye ve dün çalışılan kaslara da bakar. 53 aletli ve aletsiz hareket, 6 ısınma, 12 esneme döndürülebilen 3D modelde. Çalışan kaslar renklenir, sık hatalar modelde gösterilir. Sesli sayma, set ve kilo kaydı, kendi rutinini kurma, rozetler, gelişim grafiği, yedek. Workout planner, 3D exercise guide, daily check-in, warm-up, stretching, rep counter, muscle map.">
+<style>/*{{CSS}}*/</style>
+</head>
+<body>
+<div class="app" id="app" data-screen="splash">
+  <script>if (/[?&](embed=1|splash=0)(&|$)/.test(location.search)) document.getElementById('app').dataset.screen = '';</script>
+  <section class="stage" aria-label="3D model">
+    <canvas id="canvas" tabindex="0" role="img" aria-label="3D insan modeli. Sürükleyerek veya ok tuşlarıyla döndür."></canvas>
+    <p class="stage-msg" id="stageMsg">Model yükleniyor</p>
+
+    <div class="splash">
+      <strong>Hareket Rehberi</strong>
+      <i class="gauge" id="gauge" role="progressbar" aria-label="Uygulama açılıyor" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></i>
+      <span id="bootText">Model hazırlanıyor</span>
+    </div>
+
+    <header class="head" id="head">
+      <h1 id="title">Hareket rehberi</h1>
+      <p id="hint" aria-live="polite"></p>
+    </header>
+
+    <button class="round gear" id="settings" type="button" aria-label="Ayarlar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.800a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400M9 14.800a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400"/></svg>
+    </button>
+
+    <button class="round back" id="back" type="button" aria-label="Geri dön">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+
+    <div class="views" role="group" aria-label="Bakış açısı">
+      <button type="button" data-view="front">Ön</button>
+      <button type="button" data-view="side">Yan</button>
+      <button type="button" data-view="back">Arka</button>
+      <button type="button" data-view="top">Üst</button>
+      <button type="button" id="rotate" aria-pressed="true" aria-label="Otomatik döndür">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v4.5h-4.5"/></svg>
+      </button>
+    </div>
+
+    <div class="player">
+      <div class="compare" id="compare" role="group" aria-label="Doğru ve yanlış yapılış" hidden>
+        <button type="button" data-form="right" aria-pressed="false">Doğru</button>
+        <button type="button" data-form="wrong" aria-pressed="true">Yanlış</button>
+      </div>
+      <p id="phase"></p>
+      <div class="player-row">
+        <button class="play" id="play" type="button" aria-label="Duraklat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg>
+        </button>
+        <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Hareketin anı">
+        <button class="speed" id="speed" type="button" aria-label="Hız: normal">1x</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="panel" id="panel" tabindex="-1"></main>
+
+  <nav class="tabs" id="tabs" aria-label="Ana menü">
+    <button type="button" data-tab="bugun">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9M12 2.5v1.6M12 19.9v1.6M2.5 12h1.6M19.9 12h1.6M5.3 5.3l1.1 1.1M17.6 17.6l1.1 1.1M5.3 18.7l1.1-1.1M17.6 6.4l1.1-1.1"/></svg>Bugün</button>
+    <button type="button" data-tab="hareketler">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7v10M4 9.5v5M17 7v10M20 9.5v5M7 12h10"/></svg>Hareketler</button>
+    <button type="button" data-tab="gecmis">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-6M10 19V9M15 19v-8M20 19V5"/></svg>Geçmiş</button>
+  </nav>
+  <p class="toast" id="toast" role="status"></p>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"></dialog>
+</div>
+<script>/*{{DATA}}*/</script>
+<script>/*{{JS}}*/</script>
+</body>
+</html>
