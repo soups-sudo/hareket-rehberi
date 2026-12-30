@@ -1,0 +1,32 @@
+{
+  "enerjik": { "duration": 1.5, "camera": { "yaw": 14 }, "props": [],
+    "base": { "foot": [0.17, 0, 0.11], "footYaw": 14, "knee": [0.2, 0, 1], "armMode": "fk", "aim": [1, 0.12, 0.08], "bend": [-0.25, 1, 0], "flex": 118, "palmMode": "bend", "curl": 88 },
+    "keys": [
+      { "t": 0, "pelvis": [0, 0.892, -0.01], "spine": -4, "head": -3, "effort": 1 },
+      { "t": 0.45, "pelvis": [0, 0.918, 0], "spine": -7, "head": -6, "flex": 126, "shrug": 6, "effort": 1 }
+    ] },
+  "iyi": { "duration": 4.2, "camera": { "yaw": 26 }, "props": [],
+    "base": { "foot": [0.16, 0, 0.11], "footYaw": 14, "knee": [0.15, 0, 1], "hand": [0.215, 1.015, 0.055], "elbow": [1, 0.1, -0.35], "fingers": [-0.75, -0.35, 0.6], "palm": [-0.6, 0.1, -0.7], "curl": 14 },
+    "keys": [
+      { "t": 0, "pelvis": [0, 0.918, 0], "spine": -3, "effort": 1 },
+      { "t": 0.5, "pelvis": [0, 0.92, 0], "spine": -5, "head": -2, "effort": 1 }
+    ] },
+  "stresli": { "duration": 3.4, "camera": { "yaw": 22 }, "props": [],
+    "base": { "foot": [0.13, 0, 0.11], "footYaw": 8, "knee": [0.1, 0, 1], "handSpace": "head", "hand": [0.165, 0.02, 0.05], "elbow": [0.75, -1, 0.35], "fingers": [-0.55, 0.8, -0.2], "palm": [-0.75, -0.5, -0.2], "curl": 16 },
+    "keys": [
+      { "t": 0, "pelvis": [0, 0.914, -0.01], "spine": 14, "head": 24, "shrug": 8, "effort": 1 },
+      { "t": 0.5, "pelvis": [0, 0.91, -0.01], "spine": 18, "head": 30, "shrug": 4, "effort": 1 }
+    ] },
+  "yorgun": { "duration": 5, "camera": { "yaw": 38 }, "props": [],
+    "base": { "foot": [0.13, 0, 0.11], "footYaw": 10, "knee": [0.1, 0, 1], "armMode": "fk", "aim": [0.12, -1, 0.02], "flex": 14, "palm": [-1, 0, -0.2], "curl": 26, "shrug": -8 },
+    "keys": [
+      { "t": 0, "pelvis": [0, 0.895, -0.03], "pitch": 5, "spine": 26, "head": 36, "lean": 2, "effort": 1 },
+      { "t": 0.5, "pelvis": [0, 0.885, -0.035], "pitch": 6, "spine": 32, "head": 44, "lean": -2, "effort": 1 }
+    ] },
+  "hasta": { "duration": 3.8, "camera": { "yaw": 26 }, "props": [],
+    "base": { "foot": [0.11, 0, 0.11], "footYaw": 4, "knee": [0.05, 0, 1], "handSpace": "chest", "hand": [-0.045, -0.24, 0.2], "handR": [-0.045, -0.31, 0.2], "elbow": [0.8, -1, 0.1], "fingers": [-1, 0.05, -0.1], "palm": [0, 0, -1], "curl": 12 },
+    "keys": [
+      { "t": 0, "pelvis": [0, 0.9, -0.03], "pitch": 6, "spine": 18, "head": 26, "effort": 1 },
+      { "t": 0.5, "pelvis": [0, 0.895, -0.035], "pitch": 7, "spine": 24, "head": 32, "shrug": 6, "effort": 1 }
+    ] }
+}
